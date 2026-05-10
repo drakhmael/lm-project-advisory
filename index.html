@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>LM Project Advisory | Business and Project Coordination in Germany</title>
+  <meta name="description" content="LM Project Advisory supports entrepreneurs, investors and project owners with structured business consulting, project coordination, documentation support and stakeholder communication.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header header-on-dark" id="siteHeader">
+    <div class="container header-inner">
+      <a class="site-logo logo-home" href="#home" aria-label="LM Project Advisory Home">
+        <img
+          id="headerLogo"
+          src="images/logo-lmpa-light.svg"
+          data-logo-light="images/logo-lmpa-light.svg"
+          data-logo-dark="images/logo-lmpa-dark.svg"
+          alt="LM Project Advisory">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active" data-i18n="nav.home">Home</a>
+        <a href="#services" class="nav-link" data-i18n="nav.services">Leistungen</a>
+        <a href="#approach" class="nav-link" data-i18n="nav.approach">Ansatz</a>
+        <a href="#international" class="nav-link" data-i18n="nav.international">International</a>
+        <a href="#clients" class="nav-link" data-i18n="nav.about">Über uns</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Kontakt</a>
+
+        <button class="btn btn-header open-modal" type="button" data-i18n="cta.request">
+          Beratung anfragen
+        </button>
+
+        <div class="language-dropdown" id="languageDropdown">
+          <button class="language-current" id="languageButton" type="button" aria-expanded="false">
+            <span id="currentLanguage">DE</span>
+            <span class="language-arrow">▼</span>
+          </button>
+
+          <div class="language-menu" id="languageMenu">
+            <button type="button" data-lang="de">Deutsch</button>
+            <button type="button" data-lang="en">English</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" data-header-theme="dark">
+      <div class="hero-decor" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <h1 data-i18n="hero.title">
+            Business- und Projektkoordination in Deutschland und international
+          </h1>
+
+          <p data-i18n="hero.text">
+            LM Project Advisory unterstützt Unternehmer, Investoren und Projektträger mit strukturierter Beratung, Projektkoordination, Dokumentation und Kommunikation.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-gold open-modal" type="button" data-i18n="cta.request">
+              Beratung anfragen
+            </button>
+
+            <a class="btn btn-outline-light" href="#services" data-i18n="hero.services">
+              Unsere Leistungen
+            </a>
+          </div>
+
+          <div class="hero-slogan" data-i18n="hero.slogan">
+            Struktur. Koordination. Umsetzung.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services" data-header-theme="light">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="services.eyebrow">Was wir tun</p>
+
+          <h2 class="section-title" data-i18n="services.title">
+            Strukturierte Unterstützung für komplexe Geschäftsprozesse
+          </h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal delay-1">
+            <div class="service-icon">
+              <img src="images/icon-consulting.svg" alt="">
+            </div>
+            <h3 data-i18n="services.business.title">Business Consulting</h3>
+            <p data-i18n="services.business.text">Praktische Unterstützung bei Strukturierung und organisatorischer Klarheit.</p>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <div class="service-icon">
+              <img src="images/icon-coordination.svg" alt="">
+            </div>
+            <h3 data-i18n="services.project.title">Projektkoordination</h3>
+            <p data-i18n="services.project.text">Ganzheitliche Koordination von Projekten und Kommunikation mit allen Beteiligten.</p>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="service-icon">
+              <img src="images/icon-documentation.svg" alt="">
+            </div>
+            <h3 data-i18n="services.documentation.title">Dokumentation</h3>
+            <p data-i18n="services.documentation.text">Vorbereitung strukturierter Dokumentenpakete und Informationen.</p>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="service-icon">
+              <img src="images/icon-international.svg" alt="">
+            </div>
+            <h3 data-i18n="services.international.title">Internationale Koordination</h3>
+            <p data-i18n="services.international.text">Unterstützung bei internationalen Projekten und grenzüberschreitender Kommunikation.</p>
+          </article>
+
+          <article class="service-card reveal delay-3">
+            <div class="service-icon">
+              <img src="images/icon-communication.svg" alt="">
+            </div>
+            <h3 data-i18n="services.communication.title">Stakeholder-Kommunikation</h3>
+            <p data-i18n="services.communication.text">Klare Kommunikation mit Banken, Beratern, Behörden und Partnern.</p>
+          </article>
+
+          <article class="service-card reveal delay-3">
+            <div class="service-icon">
+              <img src="images/icon-implementation.svg" alt="">
+            </div>
+            <h3 data-i18n="services.implementation.title">Umsetzungsbegleitung</h3>
+            <p data-i18n="services.implementation.text">Nachverfolgung, Aufgabenmanagement und praktische Unterstützung bei der Umsetzung.</p>
+          </article>
+        </div>
+
+        <div class="center reveal">
+          <a href="#contact" class="btn btn-outline-dark" data-i18n="services.view">
+            Alle Leistungen ansehen
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach-section" id="approach" data-header-theme="light">
+      <div class="approach-grid">
+        <div class="approach-image reveal">
+          <img src="images/ai-image.jpg" alt="LM Project Advisory brand materials" loading="lazy">
+        </div>
+
+        <div class="approach-content reveal">
+          <div>
+            <p class="eyebrow" data-i18n="approach.eyebrow">Warum nicht nur KI?</p>
+
+            <h2 class="section-title" data-i18n="approach.title">
+              KI ist nützlich. Aber nicht genug.
+            </h2>
+
+            <p data-i18n="approach.text1">
+              KI kann Informationen liefern, Texte entwerfen und Optionen erklären. Aber KI übernimmt keine Verantwortung für die praktische Umsetzung und kommuniziert nicht in Ihrem Namen mit Banken, Notaren, Anwälten, Steuerberatern, Behörden oder Geschäftspartnern.
+            </p>
+
+            <p class="strong-text" data-i18n="approach.text2">
+              LM Project Advisory verbindet strukturiertes Denken und moderne Tools, einschließlich KI, wo sinnvoll, mit menschlichem Urteilsvermögen, praktischer Erfahrung, lokalem Kontext, Kommunikation und Verantwortung.
+            </p>
+
+            <a href="#services" class="btn btn-outline-dark" data-i18n="approach.button">
+              Unser Ansatz
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="international-section" id="international" data-header-theme="dark">
+      <div class="container international-layout">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="international.eyebrow">Internationale Koordination</p>
+
+          <h2 class="section-title" data-i18n="international.title">
+            Grenzüberschreitende Projekte, strukturiert und klar
+          </h2>
+
+          <p class="section-text" data-i18n="international.text">
+            Wir unterstützen internationale Kunden bei der Koordination über Sprachen, Länder, Berater, Institutionen und Projektpartner hinweg. Das Ziel ist einfach: klare Struktur, verlässliche Kommunikation und praktische Umsetzung.
+          </p>
+        </div>
+
+        <div class="international-points reveal delay-2">
+          <div class="international-point" data-i18n="international.point1">Markteintritt und Projektvorbereitung in Deutschland</div>
+          <div class="international-point" data-i18n="international.point2">Koordination zwischen Beratern, Banken und Partnern</div>
+          <div class="international-point" data-i18n="international.point3">Strukturierte Kommunikation im internationalen Kontext</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="clients-section" id="clients" data-header-theme="light">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="clients.eyebrow">Mit wem wir arbeiten</p>
+
+          <h2 class="section-title" data-i18n="clients.title">
+            Unsere Kunden
+          </h2>
+        </div>
+
+        <div class="clients-grid">
+          <div class="client-item reveal delay-1">
+            <span>✓</span>
+            <p data-i18n="clients.item1">Unternehmer in der Gründungsphase</p>
+          </div>
+
+          <div class="client-item reveal delay-1">
+            <span>✓</span>
+            <p data-i18n="clients.item2">Investoren und Projekteigentümer</p>
+          </div>
+
+          <div class="client-item reveal delay-2">
+            <span>✓</span>
+            <p data-i18n="clients.item3">Internationale Geschäftskunden</p>
+          </div>
+
+          <div class="client-item reveal delay-2">
+            <span>✓</span>
+            <p data-i18n="clients.item4">Unternehmen mit Expansion nach Deutschland / EU</p>
+          </div>
+
+          <div class="client-item reveal delay-3">
+            <span>✓</span>
+            <p data-i18n="clients.item5">Startups und junge Unternehmen</p>
+          </div>
+
+          <div class="client-item reveal delay-3">
+            <span>✓</span>
+            <p data-i18n="clients.item6">Professionals und Family Offices</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="footer-area" id="contact" data-header-theme="dark">
+    <div class="container">
+      <div class="footer-cta reveal">
+        <a href="#home" class="logo-home footer-cta-logo-link" aria-label="LM Project Advisory Home">
+          <img src="images/logo-lmpa-light.svg" alt="LM Project Advisory" class="footer-cta-logo">
+        </a>
+
+        <div>
+          <h2 data-i18n="footer.ctaTitle">Lassen Sie uns strukturieren, koordinieren und umsetzen.</h2>
+          <p data-i18n="footer.ctaText">
+            Wir unterstützen Ihre Geschäfts- und Projektziele mit Klarheit, Struktur und praktischer Umsetzung.
+          </p>
+        </div>
+
+        <button class="btn btn-gold open-modal" type="button" data-i18n="cta.request">
+          Beratung anfragen
+        </button>
+      </div>
+
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="logo-home" aria-label="LM Project Advisory Home">
+              <img src="images/logo-lmpa-light.svg" alt="LM Project Advisory" class="footer-logo">
+            </a>
+
+            <p data-i18n="footer.description">
+              Business- und Projektkoordination in Deutschland und international.
+            </p>
+
+            <strong data-i18n="footer.tagline">Struktur. Koordination. Umsetzung.</strong>
+          </div>
+
+          <div>
+            <h3 data-i18n="footer.servicesTitle">Leistungen</h3>
+            <ul>
+              <li><a href="#services" data-i18n="services.business.title">Business Consulting</a></li>
+              <li><a href="#services" data-i18n="services.project.title">Projektkoordination</a></li>
+              <li><a href="#services" data-i18n="services.documentation.title">Dokumentation</a></li>
+              <li><a href="#international" data-i18n="services.international.title">Internationale Koordination</a></li>
+              <li><a href="#services" data-i18n="services.communication.title">Stakeholder-Kommunikation</a></li>
+              <li><a href="#services" data-i18n="services.implementation.title">Umsetzungsbegleitung</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 data-i18n="footer.companyTitle">Unternehmen</h3>
+            <ul>
+              <li><a href="#clients" data-i18n="footer.about">Über uns</a></li>
+              <li><a href="#approach" data-i18n="footer.approach">Unser Ansatz</a></li>
+              <li><a href="#services" data-i18n="footer.why">Warum wir</a></li>
+              <li><a href="pages/privacy.html" data-i18n="footer.privacy">Datenschutz</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 data-i18n="footer.legalTitle">Rechtliches</h3>
+            <ul>
+              <li><a href="pages/imprint.html" data-i18n="footer.imprint">Impressum</a></li>
+              <li><a href="pages/privacy.html" data-i18n="footer.privacyPolicy">Datenschutzerklärung</a></li>
+              <li><a href="pages/disclaimer.html" data-i18n="footer.disclaimer">Disclaimer</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 data-i18n="footer.contactTitle">Kontakt</h3>
+            <ul>
+              <li>Hamburg, Germany</li>
+              <li><a href="tel:+4940123456789">+49 40 123 456 789</a></li>
+              <li><a href="mailto:info@lm-project-advisory.com">info@lm-project-advisory.com</a></li>
+              <li><a href="https://lev-miller.de">lev-miller.de</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          LM Project Advisory UG (haftungsbeschränkt) | Amtsgericht Hamburg, HRB 198857 | Managing Director: Lev Miller
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <div class="modal" id="consultationModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">✕</button>
+
+      <h2 id="modalTitle" data-i18n="modal.title">
+        Beratung anfragen
+      </h2>
+
+      <form class="modal-form" id="consultationForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="text" name="name" required placeholder="Ihr Name *" data-i18n-placeholder="form.name">
+        <input type="email" name="email" required placeholder="Ihre E-Mail *" data-i18n-placeholder="form.email">
+        <input type="text" name="subject" placeholder="Betreff" data-i18n-placeholder="form.subject">
+        <textarea name="message" rows="5" placeholder="Wie können wir Ihnen helfen?" data-i18n-placeholder="form.message"></textarea>
+
+        <button class="btn btn-gold" type="submit" data-i18n="form.submit">
+          Nachricht senden
+        </button>
+
+        <p class="form-message" id="formMessage" data-i18n="form.success">
+          Vielen Dank. Ihre Anfrage wurde versendet!
+        </p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
